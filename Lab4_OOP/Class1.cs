@@ -149,7 +149,7 @@ namespace Lab4_OOP
             Customer maxProducts = customers[0];
             Customer maxSpent = customers[0];
 
-            Console.WriteLine("\n===== Результати покупців =====");
+            Console.WriteLine("\nРезультати покупців");
 
             foreach (Customer customer in customers)
             {
@@ -166,7 +166,7 @@ namespace Lab4_OOP
                     maxSpent = customer;
             }
 
-            Console.WriteLine("\n===== Залишки товарів =====");
+            Console.WriteLine("\nЗалишки товарів");
 
             foreach (Product product in shop.Products)
             {
@@ -174,7 +174,7 @@ namespace Lab4_OOP
                     $"{product.Name}: {product.Quantity} шт.");
             }
 
-            Console.WriteLine("\n===== Підсумки магазину =====");
+            Console.WriteLine("\nПідсумки магазину");
             Console.WriteLine($"Прибуток: {shop.Profit} грн");
 
             Console.WriteLine(
